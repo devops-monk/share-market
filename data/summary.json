@@ -1,88 +1,88 @@
 {
   "topOverall": [
     {
+      "ticker": "FRAS.L",
+      "name": "Frasers Group",
+      "score": 78,
+      "market": "UK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "AMC",
+      "name": "AMC Entertainment",
+      "score": 73,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "JDW.L",
+      "name": "J D Wetherspoon",
+      "score": 73,
+      "market": "UK",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "RWS.L",
+      "name": "RWS Holdings",
+      "score": 72,
+      "market": "UK",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "BME.L",
+      "name": "B&M European",
+      "score": 71,
+      "market": "UK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "KGF.L",
+      "name": "Kingfisher",
+      "score": 71,
+      "market": "UK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron",
+      "score": 70,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "POOL",
+      "name": "Pool Corp",
+      "score": 70,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "UU.L",
+      "name": "United Utilities",
+      "score": 70,
+      "market": "UK",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "PETS.L",
       "name": "Pets at Home",
-      "score": 80,
+      "score": 70,
       "market": "UK",
       "capCategory": "Small"
-    },
-    {
-      "ticker": "WPP.L",
-      "name": "WPP",
-      "score": 77,
-      "market": "UK",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "ONT.L",
-      "name": "Oxford Nanopore",
-      "score": 75,
-      "market": "UK",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "HCLTECH.NS",
-      "name": "HCL Technologies",
-      "score": 75,
-      "market": "IN",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 73,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "RMV.L",
-      "name": "Rightmove",
-      "score": 73,
-      "market": "UK",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "MONY.L",
-      "name": "Moneysupermarket.com",
-      "score": 72,
-      "market": "UK",
-      "capCategory": "Small"
-    },
-    {
-      "ticker": "TCS.NS",
-      "name": "Tata Consultancy Services",
-      "score": 72,
-      "market": "IN",
-      "capCategory": "Small"
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "score": 71,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "CCL",
-      "name": "Carnival",
-      "score": 71,
-      "market": "US",
-      "capCategory": "Large"
     }
   ],
   "bottomOverall": [
     {
-      "ticker": "ARM",
-      "name": "Arm Holdings",
-      "score": 18,
+      "ticker": "JOBY",
+      "name": "Joby Aviation",
+      "score": 21,
       "market": "US",
-      "capCategory": "Large"
+      "capCategory": "Mid"
     },
     {
       "ticker": "DOCN",
       "name": "DigitalOcean",
-      "score": 22,
+      "score": 23,
       "market": "US",
       "capCategory": "Mid"
     },
@@ -94,103 +94,61 @@
       "capCategory": "Small"
     },
     {
-      "ticker": "JOBY",
-      "name": "Joby Aviation",
+      "ticker": "ARM",
+      "name": "Arm Holdings",
       "score": 23,
       "market": "US",
-      "capCategory": "Mid"
+      "capCategory": "Large"
     },
     {
-      "ticker": "CIEN",
-      "name": "Ciena Corp",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "score": 23,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
       "score": 25,
       "market": "US",
       "capCategory": "Large"
     },
     {
-      "ticker": "XPEV",
-      "name": "XPeng",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "ON",
-      "name": "ON Semiconductor",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "MSTR",
-      "name": "MicroStrategy",
+      "ticker": "BLDR",
+      "name": "Builders FirstSource",
       "score": 26,
       "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "0017.HK",
-      "name": "New World Development",
-      "score": 27,
-      "market": "HK",
       "capCategory": "Mid"
     },
     {
-      "ticker": "POLICYBZR.BO",
-      "name": "PB Fintech (PolicyBazaar)",
-      "score": 27,
-      "market": "IN",
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "DJT",
+      "name": "Trump Media",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "score": 26,
+      "market": "US",
       "capCategory": "Large"
     }
   ],
   "topLargeCap": [
     {
-      "ticker": "HCLTECH.NS",
-      "name": "HCL Technologies",
-      "score": 75,
-      "market": "IN"
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 73,
-      "market": "US"
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "score": 71,
-      "market": "US"
-    },
-    {
-      "ticker": "CCL",
-      "name": "Carnival",
-      "score": 71,
-      "market": "US"
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture",
+      "ticker": "REGN",
+      "name": "Regeneron",
       "score": 70,
       "market": "US"
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "score": 70,
-      "market": "US"
-    },
-    {
-      "ticker": "RRC",
-      "name": "Range Resources",
-      "score": 70,
-      "market": "US"
-    },
-    {
-      "ticker": "SSE.L",
-      "name": "SSE",
-      "score": 70,
-      "market": "UK"
     },
     {
       "ticker": "UU.L",
@@ -199,30 +157,66 @@
       "market": "UK"
     },
     {
-      "ticker": "TMO",
-      "name": "Thermo Fisher",
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
       "score": 69,
+      "market": "US"
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "score": 68,
+      "market": "US"
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "score": 68,
+      "market": "US"
+    },
+    {
+      "ticker": "TECHM.NS",
+      "name": "Tech Mahindra",
+      "score": 68,
+      "market": "IN"
+    },
+    {
+      "ticker": "SHL.DE",
+      "name": "Siemens Healthineers",
+      "score": 68,
+      "market": "DE"
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini",
+      "score": 68,
+      "market": "FR"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "score": 67,
+      "market": "US"
+    },
+    {
+      "ticker": "MET",
+      "name": "MetLife",
+      "score": 67,
       "market": "US"
     }
   ],
   "topMidCap": [
     {
-      "ticker": "WPP.L",
-      "name": "WPP",
-      "score": 77,
+      "ticker": "FRAS.L",
+      "name": "Frasers Group",
+      "score": 78,
       "market": "UK"
     },
     {
-      "ticker": "ONT.L",
-      "name": "Oxford Nanopore",
-      "score": 75,
-      "market": "UK"
-    },
-    {
-      "ticker": "RMV.L",
-      "name": "Rightmove",
+      "ticker": "AMC",
+      "name": "AMC Entertainment",
       "score": 73,
-      "market": "UK"
+      "market": "US"
     },
     {
       "ticker": "BME.L",
@@ -231,9 +225,15 @@
       "market": "UK"
     },
     {
-      "ticker": "VRNS",
-      "name": "Varonis Systems",
-      "score": 69,
+      "ticker": "KGF.L",
+      "name": "Kingfisher",
+      "score": 71,
+      "market": "UK"
+    },
+    {
+      "ticker": "POOL",
+      "name": "Pool Corp",
+      "score": 70,
       "market": "US"
     },
     {
@@ -243,16 +243,10 @@
       "market": "US"
     },
     {
-      "ticker": "HIK.L",
-      "name": "Hikma Pharmaceuticals",
+      "ticker": "QIA.DE",
+      "name": "Qiagen",
       "score": 69,
-      "market": "UK"
-    },
-    {
-      "ticker": "GRG.L",
-      "name": "Greggs",
-      "score": 69,
-      "market": "UK"
+      "market": "DE"
     },
     {
       "ticker": "EPAM",
@@ -261,75 +255,81 @@
       "market": "US"
     },
     {
-      "ticker": "QIA.DE",
-      "name": "Qiagen",
-      "score": 68,
-      "market": "DE"
+      "ticker": "CROX",
+      "name": "Crocs",
+      "score": 67,
+      "market": "US"
+    },
+    {
+      "ticker": "HIK.L",
+      "name": "Hikma Pharmaceuticals",
+      "score": 67,
+      "market": "UK"
     }
   ],
   "topSmallCap": [
     {
-      "ticker": "PETS.L",
-      "name": "Pets at Home",
-      "score": 80,
+      "ticker": "JDW.L",
+      "name": "J D Wetherspoon",
+      "score": 73,
       "market": "UK"
     },
     {
-      "ticker": "MONY.L",
-      "name": "Moneysupermarket.com",
+      "ticker": "RWS.L",
+      "name": "RWS Holdings",
       "score": 72,
+      "market": "UK"
+    },
+    {
+      "ticker": "PETS.L",
+      "name": "Pets at Home",
+      "score": 70,
+      "market": "UK"
+    },
+    {
+      "ticker": "AVON.L",
+      "name": "Avon Protection",
+      "score": 70,
+      "market": "UK"
+    },
+    {
+      "ticker": "ONT.L",
+      "name": "Oxford Nanopore",
+      "score": 69,
       "market": "UK"
     },
     {
       "ticker": "TCS.NS",
       "name": "Tata Consultancy Services",
-      "score": 72,
+      "score": 68,
       "market": "IN"
     },
     {
-      "ticker": "RWS.L",
-      "name": "RWS Holdings",
-      "score": 70,
-      "market": "UK"
-    },
-    {
-      "ticker": "FOUR.L",
-      "name": "4imprint",
-      "score": 69,
-      "market": "UK"
-    },
-    {
-      "ticker": "JDW.L",
-      "name": "J D Wetherspoon",
+      "ticker": "TSTL.L",
+      "name": "Tristel",
       "score": 67,
       "market": "UK"
     },
     {
-      "ticker": "MARS.L",
-      "name": "Marston's",
-      "score": 67,
+      "ticker": "DOM.L",
+      "name": "Domino's Pizza Group",
+      "score": 65,
       "market": "UK"
-    },
-    {
-      "ticker": "FRE.DE",
-      "name": "Fresenius",
-      "score": 67,
-      "market": "DE"
     },
     {
       "ticker": "ALFA.L",
       "name": "Alfa Financial Software",
-      "score": 66,
+      "score": 65,
       "market": "UK"
     },
     {
-      "ticker": "VCT.L",
-      "name": "Victrex",
-      "score": 66,
+      "ticker": "MONY.L",
+      "name": "Moneysupermarket.com",
+      "score": 65,
       "market": "UK"
     }
   ],
   "totalStocks": 859,
-  "avgScore": 51,
-  "bearishAlertCount": 332
+  "avgScore": 50,
+  "bearishAlertCount": 372
 }
