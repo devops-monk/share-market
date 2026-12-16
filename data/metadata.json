@@ -1,58 +1,58 @@
 {
-  "lastUpdated": "2026-12-12T00:23:09.816Z",
+  "lastUpdated": "2026-12-16T03:00:16.973Z",
   "stockCount": 859,
-  "bearishAlerts": 366,
+  "bearishAlerts": 370,
   "newsCount": 500,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 7066.17,
-      "sma50": 7509.68,
-      "sma200": 7374.05,
-      "changeFromHigh": -9.63,
+      "price": 6893.46,
+      "sma50": 7477.3,
+      "sma200": 7374.64,
+      "changeFromHigh": -11.84,
       "distributionDays": 5,
       "regime": "correction",
-      "signal": "Price below SMA200 — trend weakening"
+      "signal": "Down -11.8% from high — correction territory"
     },
     "uk": {
       "index": "FTSE 100",
-      "price": 10790.92,
-      "sma50": 10709.82,
-      "sma200": 10572.82,
-      "changeFromHigh": -1.71,
-      "distributionDays": 3,
+      "price": 10604.86,
+      "sma50": 10721.6,
+      "sma200": 10572.11,
+      "changeFromHigh": -3.4,
+      "distributionDays": 4,
       "regime": "bull",
-      "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
+      "signal": "Price above SMA200 — uptrend intact"
     },
     "in": {
       "index": "Nifty 50",
-      "price": 25921.8,
-      "sma50": 24125.24,
-      "sma200": 24007.17,
-      "changeFromHigh": -1.54,
+      "price": 25900.6,
+      "sma50": 24252.38,
+      "sma200": 24008.71,
+      "changeFromHigh": -1.63,
       "distributionDays": 2,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "eu": {
       "index": "DAX 40",
-      "price": 25315.6,
-      "sma50": 25647.03,
-      "sma200": 25031.69,
-      "changeFromHigh": -5.44,
-      "distributionDays": 7,
+      "price": 25141.77,
+      "sma50": 25650.8,
+      "sma200": 25045.08,
+      "changeFromHigh": -6.09,
+      "distributionDays": 6,
       "regime": "correction",
-      "signal": "7 distribution days in 25 sessions — selling pressure"
+      "signal": "6 distribution days in 25 sessions — selling pressure"
     },
     "asia": {
       "index": "Nikkei 225",
-      "price": 57564.61,
-      "sma50": 62660.61,
-      "sma200": 62572.76,
-      "changeFromHigh": -20.45,
-      "distributionDays": 3,
+      "price": 57484.78,
+      "sma50": 62111.43,
+      "sma200": 62588.84,
+      "changeFromHigh": -20.56,
+      "distributionDays": 5,
       "regime": "bear",
-      "signal": "Down -20.5% from high — bear market territory"
+      "signal": "Down -20.6% from high — bear market territory"
     },
     "overall": "bear",
     "summary": "Bear market conditions. Prioritize capital preservation. Avoid new longs, consider defensive positions."
