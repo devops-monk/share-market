@@ -1,58 +1,58 @@
 {
-  "lastUpdated": "2026-12-16T18:00:39.739Z",
+  "lastUpdated": "2026-12-17T14:12:07.558Z",
   "stockCount": 859,
-  "bearishAlerts": 374,
-  "newsCount": 500,
+  "bearishAlerts": 368,
+  "newsCount": 455,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 6943.27,
-      "sma50": 7459.79,
-      "sma200": 7375.27,
-      "changeFromHigh": -11.2,
-      "distributionDays": 7,
+      "price": 6974.08,
+      "sma50": 7460.41,
+      "sma200": 7375.43,
+      "changeFromHigh": -10.81,
+      "distributionDays": 5,
       "regime": "correction",
-      "signal": "7 distribution days in 25 sessions — selling pressure"
+      "signal": "Down -10.8% from high — correction territory"
     },
     "uk": {
       "index": "FTSE 100",
-      "price": 10496.61,
-      "sma50": 10723.62,
-      "sma200": 10572.36,
-      "changeFromHigh": -4.39,
-      "distributionDays": 3,
+      "price": 10544.62,
+      "sma50": 10725.68,
+      "sma200": 10573.01,
+      "changeFromHigh": -3.95,
+      "distributionDays": 4,
       "regime": "correction",
       "signal": "Price below SMA200 — trend weakening"
     },
     "in": {
       "index": "Nifty 50",
-      "price": 25666.7,
-      "sma50": 24382.88,
-      "sma200": 24011.42,
-      "changeFromHigh": -2.51,
+      "price": 25660.25,
+      "sma50": 24444.97,
+      "sma200": 24011.16,
+      "changeFromHigh": -2.54,
       "distributionDays": 2,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "eu": {
       "index": "DAX 40",
-      "price": 24823.37,
-      "sma50": 25639.04,
-      "sma200": 25057.87,
-      "changeFromHigh": -7.28,
-      "distributionDays": 6,
+      "price": 25039.64,
+      "sma50": 25643.69,
+      "sma200": 25066.02,
+      "changeFromHigh": -6.47,
+      "distributionDays": 7,
       "regime": "correction",
-      "signal": "6 distribution days in 25 sessions — selling pressure"
+      "signal": "7 distribution days in 25 sessions — selling pressure"
     },
     "asia": {
       "index": "Nikkei 225",
-      "price": 58033.11,
-      "sma50": 62125.7,
-      "sma200": 62592.41,
-      "changeFromHigh": -19.81,
-      "distributionDays": 2,
+      "price": 59765.96,
+      "sma50": 61716.55,
+      "sma200": 62609.93,
+      "changeFromHigh": -17.41,
+      "distributionDays": 6,
       "regime": "correction",
-      "signal": "Down -19.8% from high — correction territory"
+      "signal": "6 distribution days in 25 sessions — selling pressure"
     },
     "overall": "correction",
     "summary": "Markets showing weakness. Be selective, reduce position sizes, and tighten stops."
