@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:12:09.172Z",
+  "updatedAt": "2026-12-17T19:06:40.605Z",
   "picks": [
     {
       "id": "apewisdom:AAPL:2026-12-17:rank34",
@@ -16,6 +16,22 @@
       "upside": null,
       "headline": "Reddit buzz: 10 mentions, 14 upvotes · #34 (was #31)",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:AAPL:2026-12-17:rank29",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 12 mentions, 17 upvotes · #29 (was #29)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "stocktwits:ACN:2026-12-17:trending",
@@ -50,6 +66,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:ALL:2026-12-17:rank28",
+      "ticker": "ALL",
+      "name": "Allstate",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 12 mentions, 42 upvotes · #28 (was #48) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "apewisdom:AM:2026-12-17:rank13",
       "ticker": "AM",
       "name": "Antero Midstream",
@@ -64,6 +96,22 @@
       "upside": null,
       "headline": "Reddit buzz: 32 mentions, 83 upvotes · #13 (was #20) · trending up",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:AM:2026-12-17:rank15",
+      "ticker": "AM",
+      "name": "Antero Midstream",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 28 mentions, 112 upvotes · #15 (was #19)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "stocktwits:AMAT:2026-12-17:trending",
@@ -94,8 +142,24 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Reddit buzz: 72 mentions, 140 upvotes · #5 (was #6)",
-      "fetchedAt": "2026-12-17T14:10:11.932Z"
+      "headline": "Reddit buzz: 111 mentions, 268 upvotes · #5 (was #5)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "stocktwits:AMD:2026-12-17:trending",
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/AMD",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 570,796 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
     },
     {
       "id": "apewisdom:AMZN:2026-12-17:rank25",
@@ -114,6 +178,38 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:AMZN:2026-12-17:rank24",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 13 mentions, 48 upvotes · #24 (was #23)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "stocktwits:ARM:2026-12-17:trending",
+      "ticker": "ARM",
+      "name": "Arm Holdings Plc.",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/ARM",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 34,463 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
+    },
+    {
       "id": "apewisdom:ASTS:2026-12-17:rank37",
       "ticker": "ASTS",
       "name": "AST SpaceMobile",
@@ -130,6 +226,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:ASTS:2026-12-17:rank38",
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 10 mentions, 15 upvotes · #38 (was #36)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "apewisdom:AVGO:2026-12-17:rank35",
       "ticker": "AVGO",
       "name": "Broadcom",
@@ -144,6 +256,38 @@
       "upside": null,
       "headline": "Reddit buzz: 10 mentions, 11 upvotes · #35 (was #24) · fading",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:AVGO:2026-12-17:rank39",
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 10 mentions, 28 upvotes · #39 (was #24) · fading",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "apewisdom:DOW:2026-12-17:rank35",
+      "ticker": "DOW",
+      "name": "Dow",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 11 mentions, 28 upvotes · #35 (was #25) · fading",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "apewisdom:ES:2026-12-17:rank28",
@@ -194,6 +338,38 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:GOOGL:2026-12-17:rank14",
+      "ticker": "GOOGL",
+      "name": "Alphabet (Google)",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 33 mentions, 100 upvotes · #14 (was #9) · fading",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "apewisdom:HOOD:2026-12-17:rank32",
+      "ticker": "HOOD",
+      "name": "Robinhood",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 11 mentions, 27 upvotes · #32 (was #133) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "apewisdom:INTC:2026-12-17:rank20",
       "ticker": "INTC",
       "name": "Intel",
@@ -208,6 +384,22 @@
       "upside": null,
       "headline": "Reddit buzz: 21 mentions, 29 upvotes · #20 (was #38) · trending up",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:INTC:2026-12-17:rank41",
+      "ticker": "INTC",
+      "name": "Intel",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 10 mentions, 14 upvotes · #41 (was #39)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "apewisdom:JPM:2026-12-17:rank32",
@@ -226,6 +418,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "stocktwits:KHC:2026-12-17:trending",
+      "ticker": "KHC",
+      "name": "Kraft Heinz Co",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/KHC",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 16,296 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
+    },
+    {
       "id": "stocktwits:LEN:2026-12-17:trending",
       "ticker": "LEN",
       "name": "Lennar Corp.",
@@ -238,8 +446,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Trending on StockTwits — 7,830 watchlists",
-      "fetchedAt": "2026-12-17T14:10:11.890Z"
+      "headline": "Trending on StockTwits — 7,861 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
     },
     {
       "id": "stocktwits:LRCX:2026-12-17:trending",
@@ -286,8 +494,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Trending on StockTwits — 117,892 watchlists",
-      "fetchedAt": "2026-12-17T14:10:11.890Z"
+      "headline": "Trending on StockTwits — 118,058 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
     },
     {
       "id": "apewisdom:MRNA:2026-12-17:rank12",
@@ -306,6 +514,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:MRNA:2026-12-17:rank6",
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 66 mentions, 132 upvotes · #6 (was #169) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "apewisdom:MSFT:2026-12-17:rank19",
       "ticker": "MSFT",
       "name": "Microsoft",
@@ -320,6 +544,22 @@
       "upside": null,
       "headline": "Reddit buzz: 22 mentions, 166 upvotes · #19 (was #14) · fading",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:MSFT:2026-12-17:rank22",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 18 mentions, 206 upvotes · #22 (was #12) · fading",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "apewisdom:MSTR:2026-12-17:rank6",
@@ -338,6 +578,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:MSTR:2026-12-17:rank12",
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 34 mentions, 47 upvotes · #12 (was #16)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "stocktwits:MU:2026-12-17:trending",
       "ticker": "MU",
       "name": "Micron Technology Inc",
@@ -350,8 +606,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Trending on StockTwits — 226,147 watchlists",
-      "fetchedAt": "2026-12-17T14:10:11.890Z"
+      "headline": "Trending on StockTwits — 226,283 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
     },
     {
       "id": "apewisdom:MU:2026-12-17:rank3",
@@ -366,8 +622,56 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Reddit buzz: 319 mentions, 782 upvotes · #3 (was #5)",
-      "fetchedAt": "2026-12-17T14:10:11.932Z"
+      "headline": "Reddit buzz: 395 mentions, 917 upvotes · #3 (was #4)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "apewisdom:NFLX:2026-12-17:rank40",
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 10 mentions, 24 upvotes · #40 (was #80) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "stocktwits:NKE:2026-12-17:trending",
+      "ticker": "NKE",
+      "name": "Nike Inc",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/NKE",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 142,116 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
+    },
+    {
+      "id": "apewisdom:NOW:2026-12-17:rank23",
+      "ticker": "NOW",
+      "name": "ServiceNow",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 14 mentions, 24 upvotes · #23 (was #40) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "apewisdom:NVDA:2026-12-17:rank1",
@@ -382,8 +686,40 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Reddit buzz: 809 mentions, 2,206 upvotes · #1 (was #1)",
-      "fetchedAt": "2026-12-17T14:10:11.932Z"
+      "headline": "Reddit buzz: 894 mentions, 2,388 upvotes · #1 (was #1)",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "stocktwits:NVDA:2026-12-17:trending",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/NVDA",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 704,459 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
+    },
+    {
+      "id": "apewisdom:ON:2026-12-17:rank27",
+      "ticker": "ON",
+      "name": "ON Semiconductor",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 12 mentions, 33 upvotes · #27 (was #66) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "apewisdom:ORCL:2026-12-17:rank18",
@@ -400,6 +736,38 @@
       "upside": null,
       "headline": "Reddit buzz: 23 mentions, 240 upvotes · #18 (was #4) · fading",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:ORCL:2026-12-17:rank19",
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 19 mentions, 289 upvotes · #19 (was #6) · fading",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "stocktwits:PLTR:2026-12-17:trending",
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/PLTR",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 326,216 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
     },
     {
       "id": "apewisdom:RKLB:2026-12-17:rank17",
@@ -430,8 +798,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Trending on StockTwits — 12,011 watchlists",
-      "fetchedAt": "2026-12-17T14:10:11.890Z"
+      "headline": "Trending on StockTwits — 12,066 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
     },
     {
       "id": "stocktwits:SHOP:2026-12-17:trending",
@@ -466,6 +834,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:SNDK:2026-12-17:rank13",
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 33 mentions, 88 upvotes · #13 (was #20) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "apewisdom:SO:2026-12-17:rank22",
       "ticker": "SO",
       "name": "Southern Company",
@@ -482,6 +866,22 @@
       "fetchedAt": "2026-12-17T14:10:11.932Z"
     },
     {
+      "id": "apewisdom:SO:2026-12-17:rank18",
+      "ticker": "SO",
+      "name": "Southern Company",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 19 mentions, 40 upvotes · #18 (was #62) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
       "id": "apewisdom:TSLA:2026-12-17:rank30",
       "ticker": "TSLA",
       "name": "Tesla",
@@ -496,6 +896,54 @@
       "upside": null,
       "headline": "Reddit buzz: 11 mentions, 16 upvotes · #30 (was #8) · fading",
       "fetchedAt": "2026-12-17T14:10:11.932Z"
+    },
+    {
+      "id": "apewisdom:TSLA:2026-12-17:rank42",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 10 mentions, 18 upvotes · #42 (was #11) · fading",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
+    },
+    {
+      "id": "stocktwits:WOLF:2026-12-17:trending",
+      "ticker": "WOLF",
+      "name": "Wolfspeed Inc",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/WOLF",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 20,619 watchlists",
+      "fetchedAt": "2026-12-17T19:05:30.721Z"
+    },
+    {
+      "id": "apewisdom:WOLF:2026-12-17:rank31",
+      "ticker": "WOLF",
+      "name": "Wolfspeed",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-17",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 11 mentions, 24 upvotes · #31 (was #708) · trending up",
+      "fetchedAt": "2026-12-17T19:05:31.009Z"
     },
     {
       "id": "apewisdom:AAPL:2026-12-16:rank25",
