@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-18T18:52:17.294Z",
+  "lastUpdated": "2026-12-18T22:51:09.275Z",
   "stockCount": 859,
-  "bearishAlerts": 338,
+  "bearishAlerts": 341,
   "newsCount": 500,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 7295.63,
-      "sma50": 7438.91,
-      "sma200": 7379.39,
-      "changeFromHigh": -6.69,
-      "distributionDays": 6,
+      "price": 7301.33,
+      "sma50": 7439.02,
+      "sma200": 7379.41,
+      "changeFromHigh": -6.62,
+      "distributionDays": 5,
       "regime": "correction",
-      "signal": "6 distribution days in 25 sessions — selling pressure"
+      "signal": "Price below SMA200 — trend weakening"
     },
     "uk": {
       "index": "FTSE 100",
