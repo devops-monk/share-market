@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-18T13:53:52.106Z",
+  "lastUpdated": "2026-12-18T18:52:17.294Z",
   "stockCount": 859,
-  "bearishAlerts": 359,
-  "newsCount": 475,
+  "bearishAlerts": 338,
+  "newsCount": 500,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 7196.6,
-      "sma50": 7448.3,
-      "sma200": 7377.06,
-      "changeFromHigh": -7.96,
-      "distributionDays": 5,
+      "price": 7295.63,
+      "sma50": 7438.91,
+      "sma200": 7379.39,
+      "changeFromHigh": -6.69,
+      "distributionDays": 6,
       "regime": "correction",
-      "signal": "Price below SMA200 — trend weakening"
+      "signal": "6 distribution days in 25 sessions — selling pressure"
     },
     "uk": {
       "index": "FTSE 100",
-      "price": 10620.64,
-      "sma50": 10728.09,
-      "sma200": 10574.95,
-      "changeFromHigh": -3.26,
+      "price": 10684.84,
+      "sma50": 10729.37,
+      "sma200": 10575.27,
+      "changeFromHigh": -2.67,
       "distributionDays": 4,
       "regime": "bull",
       "signal": "Price above SMA200 — uptrend intact"
@@ -27,19 +27,19 @@
     "in": {
       "index": "Nifty 50",
       "price": 25728.55,
-      "sma50": 24504.02,
-      "sma200": 24012.68,
+      "sma50": 24444.97,
+      "sma200": 24011.16,
       "changeFromHigh": -2.28,
-      "distributionDays": 2,
+      "distributionDays": 3,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "eu": {
       "index": "DAX 40",
-      "price": 25281.06,
-      "sma50": 25650.28,
-      "sma200": 25073.26,
-      "changeFromHigh": -5.57,
+      "price": 25464.88,
+      "sma50": 25653.96,
+      "sma200": 25074.18,
+      "changeFromHigh": -4.88,
       "distributionDays": 7,
       "regime": "correction",
       "signal": "7 distribution days in 25 sessions — selling pressure"
@@ -47,10 +47,10 @@
     "asia": {
       "index": "Nikkei 225",
       "price": 60482.35,
-      "sma50": 61512.52,
-      "sma200": 62625.74,
+      "sma50": 61716.55,
+      "sma200": 62609.93,
       "changeFromHigh": -16.42,
-      "distributionDays": 5,
+      "distributionDays": 4,
       "regime": "correction",
       "signal": "Down -16.4% from high — correction territory"
     },

@@ -1,81 +1,95 @@
 {
   "topOverall": [
     {
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "score": 76,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
-      "score": 73,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "0006.HK",
-      "name": "Power Assets Holdings",
-      "score": 73,
-      "market": "HK",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "9432.T",
-      "name": "NTT",
-      "score": 71,
-      "market": "JP",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "4911.T",
-      "name": "Shiseido",
-      "score": 71,
-      "market": "JP",
-      "capCategory": "Large"
+      "ticker": "BME.L",
+      "name": "B&M European",
+      "score": 83,
+      "market": "UK",
+      "capCategory": "Mid"
     },
     {
       "ticker": "MONY.L",
       "name": "Moneysupermarket.com",
-      "score": 70,
+      "score": 75,
       "market": "UK",
       "capCategory": "Small"
     },
     {
+      "ticker": "BLND.L",
+      "name": "British Land",
+      "score": 74,
+      "market": "UK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "HMSO.L",
+      "name": "Hammerson",
+      "score": 74,
+      "market": "UK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival",
+      "score": 73,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "FRAS.L",
+      "name": "Frasers Group",
+      "score": 73,
+      "market": "UK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "ADM.L",
+      "name": "Admiral Group",
+      "score": 73,
+      "market": "UK",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "7751.T",
       "name": "Canon",
-      "score": 70,
+      "score": 73,
       "market": "JP",
       "capCategory": "Large"
     },
     {
-      "ticker": "WRB",
-      "name": "W. R. Berkley",
-      "score": 69,
-      "market": "US",
+      "ticker": "SMT.L",
+      "name": "Scottish Mortgage",
+      "score": 72,
+      "market": "UK",
       "capCategory": "Large"
     },
     {
-      "ticker": "EPAM",
-      "name": "EPAM Systems",
-      "score": 69,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "PCOR",
-      "name": "Procore Technologies",
-      "score": 69,
-      "market": "US",
+      "ticker": "RKT.L",
+      "name": "Reckitt Benckiser",
+      "score": 71,
+      "market": "UK",
       "capCategory": "Large"
     }
   ],
   "bottomOverall": [
     {
-      "ticker": "INTC",
-      "name": "Intel",
-      "score": 19,
+      "ticker": "BLDR",
+      "name": "Builders FirstSource",
+      "score": 18,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "DOCN",
+      "name": "DigitalOcean",
+      "score": 20,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "score": 21,
       "market": "US",
       "capCategory": "Large"
     },
@@ -87,80 +101,90 @@
       "capCategory": "Small"
     },
     {
-      "ticker": "MRVL",
-      "name": "Marvell Technology",
-      "score": 24,
+      "ticker": "FMC",
+      "name": "FMC Corp",
+      "score": 23,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "score": 23,
       "market": "US",
       "capCategory": "Large"
     },
     {
-      "ticker": "MARA",
-      "name": "Marathon Digital",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Small"
-    },
-    {
       "ticker": "BROS",
       "name": "Dutch Bros",
-      "score": 25,
+      "score": 24,
       "market": "US",
       "capCategory": "Mid"
-    },
-    {
-      "ticker": "APLD",
-      "name": "Applied Digital",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "BLDR",
-      "name": "Builders FirstSource",
-      "score": 26,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "CAVA",
-      "name": "Cava Group",
-      "score": 26,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "SRPT",
-      "name": "Sarepta Therapeutics",
-      "score": 26,
-      "market": "US",
-      "capCategory": "Small"
     },
     {
       "ticker": "WHR",
       "name": "Whirlpool",
-      "score": 27,
+      "score": 25,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
+      "score": 26,
       "market": "US",
       "capCategory": "Small"
     }
   ],
   "topLargeCap": [
     {
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "score": 76,
-      "market": "US"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
+      "ticker": "CCL",
+      "name": "Carnival",
       "score": 73,
       "market": "US"
     },
     {
-      "ticker": "0006.HK",
-      "name": "Power Assets Holdings",
+      "ticker": "ADM.L",
+      "name": "Admiral Group",
       "score": 73,
-      "market": "HK"
+      "market": "UK"
+    },
+    {
+      "ticker": "7751.T",
+      "name": "Canon",
+      "score": 73,
+      "market": "JP"
+    },
+    {
+      "ticker": "SMT.L",
+      "name": "Scottish Mortgage",
+      "score": 72,
+      "market": "UK"
+    },
+    {
+      "ticker": "RKT.L",
+      "name": "Reckitt Benckiser",
+      "score": 71,
+      "market": "UK"
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "score": 71,
+      "market": "DE"
+    },
+    {
+      "ticker": "CAP.PA",
+      "name": "Capgemini",
+      "score": 71,
+      "market": "FR"
     },
     {
       "ticker": "9432.T",
@@ -169,108 +193,96 @@
       "market": "JP"
     },
     {
-      "ticker": "4911.T",
-      "name": "Shiseido",
+      "ticker": "0006.HK",
+      "name": "Power Assets Holdings",
       "score": 71,
-      "market": "JP"
+      "market": "HK"
     },
     {
-      "ticker": "7751.T",
-      "name": "Canon",
+      "ticker": "SHL.DE",
+      "name": "Siemens Healthineers",
       "score": 70,
-      "market": "JP"
-    },
-    {
-      "ticker": "WRB",
-      "name": "W. R. Berkley",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "PCOR",
-      "name": "Procore Technologies",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "9433.T",
-      "name": "KDDI",
-      "score": 69,
-      "market": "JP"
-    },
-    {
-      "ticker": "RBLX",
-      "name": "Roblox",
-      "score": 68,
-      "market": "US"
+      "market": "DE"
     }
   ],
   "topMidCap": [
     {
-      "ticker": "EPAM",
-      "name": "EPAM Systems",
-      "score": 69,
-      "market": "US"
+      "ticker": "BME.L",
+      "name": "B&M European",
+      "score": 83,
+      "market": "UK"
+    },
+    {
+      "ticker": "BLND.L",
+      "name": "British Land",
+      "score": 74,
+      "market": "UK"
+    },
+    {
+      "ticker": "HMSO.L",
+      "name": "Hammerson",
+      "score": 74,
+      "market": "UK"
     },
     {
       "ticker": "FRAS.L",
       "name": "Frasers Group",
-      "score": 69,
+      "score": 73,
       "market": "UK"
     },
     {
-      "ticker": "BME.L",
-      "name": "B&M European",
-      "score": 69,
+      "ticker": "AUTO.L",
+      "name": "Auto Trader",
+      "score": 71,
       "market": "UK"
+    },
+    {
+      "ticker": "ONT.L",
+      "name": "Oxford Nanopore",
+      "score": 71,
+      "market": "UK"
+    },
+    {
+      "ticker": "RELY",
+      "name": "Remitly Global",
+      "score": 70,
+      "market": "US"
     },
     {
       "ticker": "LAND.L",
       "name": "Land Securities",
-      "score": 69,
+      "score": 70,
+      "market": "UK"
+    },
+    {
+      "ticker": "HIK.L",
+      "name": "Hikma Pharmaceuticals",
+      "score": 70,
       "market": "UK"
     },
     {
       "ticker": "BRZE",
       "name": "Braze",
-      "score": 67,
+      "score": 68,
       "market": "US"
-    },
-    {
-      "ticker": "RELY",
-      "name": "Remitly Global",
-      "score": 66,
-      "market": "US"
-    },
-    {
-      "ticker": "HIK.L",
-      "name": "Hikma Pharmaceuticals",
-      "score": 66,
-      "market": "UK"
-    },
-    {
-      "ticker": "LTC",
-      "name": "LTC Properties",
-      "score": 65,
-      "market": "US"
-    },
-    {
-      "ticker": "TTC",
-      "name": "Toro Company",
-      "score": 65,
-      "market": "US"
-    },
-    {
-      "ticker": "JD.L",
-      "name": "JD Sports Fashion",
-      "score": 64,
-      "market": "UK"
     }
   ],
   "topSmallCap": [
     {
       "ticker": "MONY.L",
       "name": "Moneysupermarket.com",
+      "score": 75,
+      "market": "UK"
+    },
+    {
+      "ticker": "PETS.L",
+      "name": "Pets at Home",
+      "score": 71,
+      "market": "UK"
+    },
+    {
+      "ticker": "CARD.L",
+      "name": "Card Factory",
       "score": 70,
       "market": "UK"
     },
@@ -281,55 +293,43 @@
       "market": "UK"
     },
     {
-      "ticker": "BVXP.L",
-      "name": "Bioventix",
+      "ticker": "AVON.L",
+      "name": "Avon Protection",
       "score": 69,
       "market": "UK"
     },
     {
-      "ticker": "CARD.L",
-      "name": "Card Factory",
-      "score": 66,
+      "ticker": "DNLM.L",
+      "name": "Dunelm",
+      "score": 68,
       "market": "UK"
     },
     {
-      "ticker": "PETS.L",
-      "name": "Pets at Home",
-      "score": 64,
+      "ticker": "BVXP.L",
+      "name": "Bioventix",
+      "score": 66,
       "market": "UK"
     },
     {
       "ticker": "VCT.L",
       "name": "Victrex",
-      "score": 64,
+      "score": 66,
       "market": "UK"
     },
     {
-      "ticker": "TCS.NS",
-      "name": "Tata Consultancy Services",
-      "score": 64,
-      "market": "IN"
-    },
-    {
-      "ticker": "DNLM.L",
-      "name": "Dunelm",
-      "score": 63,
+      "ticker": "BYIT.L",
+      "name": "Bytes Technology",
+      "score": 65,
       "market": "UK"
     },
     {
-      "ticker": "RPD",
-      "name": "Rapid7",
-      "score": 62,
-      "market": "US"
-    },
-    {
-      "ticker": "AVON.L",
-      "name": "Avon Protection",
-      "score": 62,
+      "ticker": "KNOS.L",
+      "name": "Kainos Group",
+      "score": 65,
       "market": "UK"
     }
   ],
   "totalStocks": 859,
   "avgScore": 50,
-  "bearishAlertCount": 359
+  "bearishAlertCount": 338
 }
