@@ -1,6 +1,13 @@
 {
   "topOverall": [
     {
+      "ticker": "U",
+      "name": "Unity Software",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "REGN",
       "name": "Regeneron",
       "score": 71,
@@ -8,10 +15,10 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "GEN",
-      "name": "Gen Digital",
+      "ticker": "IMB.L",
+      "name": "Imperial Brands",
       "score": 71,
-      "market": "US",
+      "market": "UK",
       "capCategory": "Large"
     },
     {
@@ -36,20 +43,6 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "CLX",
-      "name": "Clorox",
-      "score": 70,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "IMB.L",
-      "name": "Imperial Brands",
-      "score": 70,
-      "market": "UK",
-      "capCategory": "Large"
-    },
-    {
       "ticker": "MUV2.DE",
       "name": "Munich Re",
       "score": 70,
@@ -69,26 +62,33 @@
       "score": 70,
       "market": "FR",
       "capCategory": "Large"
+    },
+    {
+      "ticker": "7203.T",
+      "name": "Toyota Motor",
+      "score": 70,
+      "market": "JP",
+      "capCategory": "Large"
     }
   ],
   "bottomOverall": [
     {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "score": 20,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "BLDR",
       "name": "Builders FirstSource",
-      "score": 20,
+      "score": 21,
       "market": "US",
       "capCategory": "Mid"
     },
     {
       "ticker": "MRVL",
       "name": "Marvell Technology",
-      "score": 21,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings",
       "score": 21,
       "market": "US",
       "capCategory": "Large"
@@ -108,32 +108,11 @@
       "capCategory": "Mid"
     },
     {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Small"
-    },
-    {
-      "ticker": "ASTS",
-      "name": "AST SpaceMobile",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "APLD",
-      "name": "Applied Digital",
+      "ticker": "CAVA",
+      "name": "Cava Group",
       "score": 25,
       "market": "US",
       "capCategory": "Mid"
-    },
-    {
-      "ticker": "MARA",
-      "name": "Marathon Digital",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Small"
     },
     {
       "ticker": "POLICYBZR.BO",
@@ -141,9 +120,36 @@
       "score": 26,
       "market": "IN",
       "capCategory": "Large"
+    },
+    {
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Mid"
     }
   ],
   "topLargeCap": [
+    {
+      "ticker": "U",
+      "name": "Unity Software",
+      "score": 71,
+      "market": "US"
+    },
     {
       "ticker": "REGN",
       "name": "Regeneron",
@@ -151,10 +157,10 @@
       "market": "US"
     },
     {
-      "ticker": "GEN",
-      "name": "Gen Digital",
+      "ticker": "IMB.L",
+      "name": "Imperial Brands",
       "score": 71,
-      "market": "US"
+      "market": "UK"
     },
     {
       "ticker": "CBOE",
@@ -167,18 +173,6 @@
       "name": "CDW Corp",
       "score": 70,
       "market": "US"
-    },
-    {
-      "ticker": "CLX",
-      "name": "Clorox",
-      "score": 70,
-      "market": "US"
-    },
-    {
-      "ticker": "IMB.L",
-      "name": "Imperial Brands",
-      "score": 70,
-      "market": "UK"
     },
     {
       "ticker": "MUV2.DE",
@@ -199,6 +193,12 @@
       "market": "FR"
     },
     {
+      "ticker": "7203.T",
+      "name": "Toyota Motor",
+      "score": 70,
+      "market": "JP"
+    },
+    {
       "ticker": "MRNA",
       "name": "Moderna",
       "score": 69,
@@ -206,6 +206,12 @@
     }
   ],
   "topMidCap": [
+    {
+      "ticker": "AMC",
+      "name": "AMC Entertainment",
+      "score": 69,
+      "market": "US"
+    },
     {
       "ticker": "LAND.L",
       "name": "Land Securities",
@@ -225,22 +231,16 @@
       "market": "US"
     },
     {
-      "ticker": "AMC",
-      "name": "AMC Entertainment",
-      "score": 67,
-      "market": "US"
-    },
-    {
-      "ticker": "GTLB",
-      "name": "GitLab",
-      "score": 67,
-      "market": "US"
-    },
-    {
       "ticker": "BME.L",
       "name": "B&M European",
       "score": 67,
       "market": "UK"
+    },
+    {
+      "ticker": "LTC",
+      "name": "LTC Properties",
+      "score": 66,
+      "market": "US"
     },
     {
       "ticker": "OCDO.L",
@@ -249,22 +249,22 @@
       "market": "UK"
     },
     {
+      "ticker": "GTLB",
+      "name": "GitLab",
+      "score": 65,
+      "market": "US"
+    },
+    {
       "ticker": "EPAM",
       "name": "EPAM Systems",
       "score": 65,
       "market": "US"
     },
     {
-      "ticker": "BLND.L",
-      "name": "British Land",
+      "ticker": "WING",
+      "name": "Wingstop",
       "score": 65,
-      "market": "UK"
-    },
-    {
-      "ticker": "GRG.L",
-      "name": "Greggs",
-      "score": 65,
-      "market": "UK"
+      "market": "US"
     }
   ],
   "topSmallCap": [
@@ -299,6 +299,12 @@
       "market": "DE"
     },
     {
+      "ticker": "RPD",
+      "name": "Rapid7",
+      "score": 63,
+      "market": "US"
+    },
+    {
       "ticker": "DNLM.L",
       "name": "Dunelm",
       "score": 63,
@@ -321,15 +327,9 @@
       "name": "Victrex",
       "score": 63,
       "market": "UK"
-    },
-    {
-      "ticker": "SUPR.L",
-      "name": "Supermarket Income REIT",
-      "score": 63,
-      "market": "UK"
     }
   ],
   "totalStocks": 859,
   "avgScore": 50,
-  "bearishAlertCount": 300
+  "bearishAlertCount": 303
 }

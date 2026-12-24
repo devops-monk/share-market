@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-24T14:53:53.491Z",
+  "lastUpdated": "2026-12-24T20:41:56.740Z",
   "stockCount": 859,
-  "bearishAlerts": 300,
-  "newsCount": 495,
+  "bearishAlerts": 303,
+  "newsCount": 500,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 7418.75,
-      "sma50": 7405.45,
-      "sma200": 7391.27,
-      "changeFromHigh": -5.12,
+      "price": 7430.93,
+      "sma50": 7405.69,
+      "sma200": 7391.33,
+      "changeFromHigh": -4.96,
       "distributionDays": 5,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "uk": {
       "index": "FTSE 100",
-      "price": 10946.32,
-      "sma50": 10740.12,
-      "sma200": 10585.71,
-      "changeFromHigh": -0.29,
+      "price": 10938,
+      "sma50": 10739.96,
+      "sma200": 10585.67,
+      "changeFromHigh": -0.37,
       "distributionDays": 3,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
@@ -27,8 +27,8 @@
     "in": {
       "index": "Nifty 50",
       "price": 25280.4,
-      "sma50": 24746.33,
-      "sma200": 24016.73,
+      "sma50": 24687.99,
+      "sma200": 24014.66,
       "changeFromHigh": -3.98,
       "distributionDays": 2,
       "regime": "bull",
@@ -47,10 +47,10 @@
     "asia": {
       "index": "Nikkei 225",
       "price": 60615.39,
-      "sma50": 60860.08,
-      "sma200": 62670.84,
+      "sma50": 61003.33,
+      "sma200": 62658.05,
       "changeFromHigh": -16.24,
-      "distributionDays": 4,
+      "distributionDays": 2,
       "regime": "correction",
       "signal": "Down -16.2% from high — correction territory"
     },
