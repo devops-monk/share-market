@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T14:43:58.720Z",
+  "lastUpdated": "2026-12-25T20:36:45.728Z",
   "stockCount": 859,
-  "bearishAlerts": 299,
-  "newsCount": 495,
+  "bearishAlerts": 298,
+  "newsCount": 485,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
@@ -47,10 +47,10 @@
     "asia": {
       "index": "Nikkei 225",
       "price": 60245.04,
-      "sma50": 60710.1,
-      "sma200": 62690.67,
+      "sma50": 60860.08,
+      "sma200": 62670.84,
       "changeFromHigh": -16.75,
-      "distributionDays": 4,
+      "distributionDays": 2,
       "regime": "correction",
       "signal": "Down -16.7% from high — correction territory"
     },

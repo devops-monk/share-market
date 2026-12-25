@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:44:00.292Z",
+  "updatedAt": "2026-12-25T20:36:47.366Z",
   "picks": [
     {
       "id": "apewisdom:AAPL:2026-12-25:rank19",
@@ -62,8 +62,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Reddit buzz: 28 mentions, 49 upvotes · #7 (was #8)",
-      "fetchedAt": "2026-12-25T01:15:25.287Z"
+      "headline": "Reddit buzz: 18 mentions, 144 upvotes · #7 (was #7)",
+      "fetchedAt": "2026-12-25T20:35:46.377Z"
     },
     {
       "id": "apewisdom:AMD:2026-12-25:rank12",
@@ -146,6 +146,22 @@
       "fetchedAt": "2026-12-25T14:42:03.655Z"
     },
     {
+      "id": "stocktwits:BIDU:2026-12-25:trending",
+      "ticker": "BIDU",
+      "name": "Baidu Inc - ADR",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/BIDU",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 66,518 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
+    },
+    {
       "id": "stocktwits:BIIB:2026-12-25:trending",
       "ticker": "BIIB",
       "name": "Biogen Inc",
@@ -160,6 +176,22 @@
       "upside": null,
       "headline": "Trending on StockTwits — 18,577 watchlists",
       "fetchedAt": "2026-12-25T14:42:03.655Z"
+    },
+    {
+      "id": "stocktwits:BLK:2026-12-25:trending",
+      "ticker": "BLK",
+      "name": "Blackrock Inc.",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/BLK",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 13,744 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
     },
     {
       "id": "stocktwits:COIN:2026-12-25:trending",
@@ -192,6 +224,22 @@
       "upside": null,
       "headline": "Trending on StockTwits — 37,461 watchlists",
       "fetchedAt": "2026-12-25T14:42:03.655Z"
+    },
+    {
+      "id": "stocktwits:DASH:2026-12-25:trending",
+      "ticker": "DASH",
+      "name": "DoorDash Inc - Ordinary Shares - Class A",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/DASH",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 18,732 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
     },
     {
       "id": "stocktwits:EBAY:2026-12-25:trending",
@@ -306,6 +354,22 @@
       "fetchedAt": "2026-12-25T01:15:25.163Z"
     },
     {
+      "id": "stocktwits:KHC:2026-12-25:trending",
+      "ticker": "KHC",
+      "name": "Kraft Heinz Co",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/KHC",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 16,313 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
+    },
+    {
       "id": "stocktwits:LRCX:2026-12-25:trending",
       "ticker": "LRCX",
       "name": "Lam Research Corp.",
@@ -320,6 +384,38 @@
       "upside": null,
       "headline": "Trending on StockTwits — 23,282 watchlists",
       "fetchedAt": "2026-12-25T01:15:25.163Z"
+    },
+    {
+      "id": "stocktwits:LYFT:2026-12-25:trending",
+      "ticker": "LYFT",
+      "name": "Lyft Inc",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/LYFT",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 42,330 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
+    },
+    {
+      "id": "stocktwits:MCD:2026-12-25:trending",
+      "ticker": "MCD",
+      "name": "McDonald's Corp",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/MCD",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 42,911 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
     },
     {
       "id": "apewisdom:MSFT:2026-12-25:rank22",
@@ -386,6 +482,22 @@
       "fetchedAt": "2026-12-25T14:42:03.895Z"
     },
     {
+      "id": "apewisdom:MU:2026-12-25:rank10",
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 15 mentions, 636 upvotes · #10 (was #3) · fading",
+      "fetchedAt": "2026-12-25T20:35:46.377Z"
+    },
+    {
       "id": "apewisdom:NVDA:2026-12-25:rank2",
       "ticker": "NVDA",
       "name": "NVIDIA",
@@ -398,8 +510,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Reddit buzz: 94 mentions, 1,007 upvotes · #2 (was #1)",
-      "fetchedAt": "2026-12-25T14:42:03.895Z"
+      "headline": "Reddit buzz: 39 mentions, 95 upvotes · #2 (was #1)",
+      "fetchedAt": "2026-12-25T20:35:46.377Z"
     },
     {
       "id": "stocktwits:PEP:2026-12-25:trending",
@@ -416,6 +528,22 @@
       "upside": null,
       "headline": "Trending on StockTwits — 24,516 watchlists",
       "fetchedAt": "2026-12-25T01:15:25.163Z"
+    },
+    {
+      "id": "stocktwits:REGN:2026-12-25:trending",
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/REGN",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 17,734 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
     },
     {
       "id": "stocktwits:RIOT:2026-12-25:trending",
@@ -450,6 +578,22 @@
       "fetchedAt": "2026-12-25T14:42:03.895Z"
     },
     {
+      "id": "stocktwits:RVMD:2026-12-25:trending",
+      "ticker": "RVMD",
+      "name": "Revolution Medicines Inc",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/RVMD",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 3,597 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
+    },
+    {
       "id": "stocktwits:SHOP:2026-12-25:trending",
       "ticker": "SHOP",
       "name": "Shopify Inc",
@@ -462,8 +606,8 @@
       "analyst": null,
       "priceTarget": null,
       "upside": null,
-      "headline": "Trending on StockTwits — 139,367 watchlists",
-      "fetchedAt": "2026-12-25T14:42:03.655Z"
+      "headline": "Trending on StockTwits — 139,368 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
     },
     {
       "id": "apewisdom:SNDK:2026-12-25:rank15",
@@ -530,6 +674,38 @@
       "fetchedAt": "2026-12-25T14:42:03.895Z"
     },
     {
+      "id": "apewisdom:TSLA:2026-12-25:rank13",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "source": "ApeWisdom (Reddit)",
+      "sourceUrl": "https://apewisdom.io",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Reddit buzz: 10 mentions, 15 upvotes · #13 (was #13)",
+      "fetchedAt": "2026-12-25T20:35:46.377Z"
+    },
+    {
+      "id": "stocktwits:TXN:2026-12-25:trending",
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc.",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/TXN",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 13,388 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
+    },
+    {
       "id": "stocktwits:UBER:2026-12-25:trending",
       "ticker": "UBER",
       "name": "Uber Technologies Inc",
@@ -560,6 +736,22 @@
       "upside": null,
       "headline": "Trending on StockTwits — 97,329 watchlists",
       "fetchedAt": "2026-12-25T14:42:03.655Z"
+    },
+    {
+      "id": "stocktwits:VRTX:2026-12-25:trending",
+      "ticker": "VRTX",
+      "name": "Vertex Pharmaceuticals, Inc.",
+      "market": "US",
+      "source": "StockTwits",
+      "sourceUrl": "https://stocktwits.com/symbol/VRTX",
+      "sourceType": "community",
+      "date": "2026-12-25",
+      "callType": "Watch",
+      "analyst": null,
+      "priceTarget": null,
+      "upside": null,
+      "headline": "Trending on StockTwits — 13,073 watchlists",
+      "fetchedAt": "2026-12-25T20:35:46.159Z"
     },
     {
       "id": "apewisdom:AAPL:2026-12-24:rank24",
