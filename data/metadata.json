@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T01:16:23.387Z",
+  "lastUpdated": "2026-12-25T14:43:58.720Z",
   "stockCount": 859,
-  "bearishAlerts": 320,
-  "newsCount": 500,
+  "bearishAlerts": 299,
+  "newsCount": 495,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
@@ -17,18 +17,18 @@
     "uk": {
       "index": "FTSE 100",
       "price": 10938,
-      "sma50": 10738.01,
-      "sma200": 10582.51,
+      "sma50": 10739.96,
+      "sma200": 10585.67,
       "changeFromHigh": -0.37,
-      "distributionDays": 5,
+      "distributionDays": 2,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "in": {
       "index": "Nifty 50",
       "price": 25280.4,
-      "sma50": 24687.99,
-      "sma200": 24014.66,
+      "sma50": 24746.33,
+      "sma200": 24016.73,
       "changeFromHigh": -3.98,
       "distributionDays": 2,
       "regime": "bull",
@@ -46,13 +46,13 @@
     },
     "asia": {
       "index": "Nikkei 225",
-      "price": 60556.98,
-      "sma50": 60858.92,
-      "sma200": 62670.55,
-      "changeFromHigh": -16.32,
+      "price": 60245.04,
+      "sma50": 60710.1,
+      "sma200": 62690.67,
+      "changeFromHigh": -16.75,
       "distributionDays": 4,
       "regime": "correction",
-      "signal": "Down -16.3% from high — correction territory"
+      "signal": "Down -16.7% from high — correction territory"
     },
     "overall": "correction",
     "summary": "Markets showing weakness. Be selective, reduce position sizes, and tighten stops."
