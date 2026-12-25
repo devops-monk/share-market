@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-24T20:41:56.740Z",
+  "lastUpdated": "2026-12-25T01:16:23.387Z",
   "stockCount": 859,
-  "bearishAlerts": 303,
+  "bearishAlerts": 320,
   "newsCount": 500,
   "marketRegime": {
     "us": {
@@ -17,10 +17,10 @@
     "uk": {
       "index": "FTSE 100",
       "price": 10938,
-      "sma50": 10739.96,
-      "sma200": 10585.67,
+      "sma50": 10738.01,
+      "sma200": 10582.51,
       "changeFromHigh": -0.37,
-      "distributionDays": 3,
+      "distributionDays": 5,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
@@ -46,13 +46,13 @@
     },
     "asia": {
       "index": "Nikkei 225",
-      "price": 60615.39,
-      "sma50": 61003.33,
-      "sma200": 62658.05,
-      "changeFromHigh": -16.24,
-      "distributionDays": 2,
+      "price": 60556.98,
+      "sma50": 60858.92,
+      "sma200": 62670.55,
+      "changeFromHigh": -16.32,
+      "distributionDays": 4,
       "regime": "correction",
-      "signal": "Down -16.2% from high — correction territory"
+      "signal": "Down -16.3% from high — correction territory"
     },
     "overall": "correction",
     "summary": "Markets showing weakness. Be selective, reduce position sizes, and tighten stops."
