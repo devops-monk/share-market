@@ -1,9 +1,23 @@
 {
   "topOverall": [
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "score": 74,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "U",
       "name": "Unity Software",
       "score": 72,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "score": 71,
       "market": "US",
       "capCategory": "Large"
     },
@@ -15,8 +29,8 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corp",
+      "ticker": "PCOR",
+      "name": "Procore Technologies",
       "score": 71,
       "market": "US",
       "capCategory": "Large"
@@ -36,11 +50,18 @@
       "capCategory": "Small"
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
+      "ticker": "CDW",
+      "name": "CDW Corp",
       "score": 70,
       "market": "US",
       "capCategory": "Large"
+    },
+    {
+      "ticker": "BRZE",
+      "name": "Braze",
+      "score": 70,
+      "market": "US",
+      "capCategory": "Mid"
     },
     {
       "ticker": "MUV2.DE",
@@ -48,36 +69,15 @@
       "score": 70,
       "market": "DE",
       "capCategory": "Large"
-    },
-    {
-      "ticker": "SHL.DE",
-      "name": "Siemens Healthineers",
-      "score": 70,
-      "market": "DE",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "CAP.PA",
-      "name": "Capgemini",
-      "score": 70,
-      "market": "FR",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "score": 69,
-      "market": "US",
-      "capCategory": "Large"
     }
   ],
   "bottomOverall": [
     {
-      "ticker": "BLDR",
-      "name": "Builders FirstSource",
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
       "score": 20,
       "market": "US",
-      "capCategory": "Mid"
+      "capCategory": "Small"
     },
     {
       "ticker": "ARM",
@@ -87,6 +87,20 @@
       "capCategory": "Large"
     },
     {
+      "ticker": "BLDR",
+      "name": "Builders FirstSource",
+      "score": 21,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "DOCN",
+      "name": "DigitalOcean",
+      "score": 21,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
       "ticker": "MRVL",
       "name": "Marvell Technology",
       "score": 21,
@@ -94,11 +108,11 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "DOCN",
-      "name": "DigitalOcean",
-      "score": 23,
+      "ticker": "BYND",
+      "name": "Beyond Meat",
+      "score": 25,
       "market": "US",
-      "capCategory": "Mid"
+      "capCategory": "Small"
     },
     {
       "ticker": "CAVA",
@@ -106,6 +120,13 @@
       "score": 25,
       "market": "US",
       "capCategory": "Mid"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Large"
     },
     {
       "ticker": "0017.HK",
@@ -120,34 +141,25 @@
       "score": 26,
       "market": "IN",
       "capCategory": "Large"
-    },
-    {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies",
-      "score": 26,
-      "market": "US",
-      "capCategory": "Small"
-    },
-    {
-      "ticker": "ASTS",
-      "name": "AST SpaceMobile",
-      "score": 26,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "APLD",
-      "name": "Applied Digital",
-      "score": 26,
-      "market": "US",
-      "capCategory": "Mid"
     }
   ],
   "topLargeCap": [
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "score": 74,
+      "market": "US"
+    },
+    {
       "ticker": "U",
       "name": "Unity Software",
       "score": 72,
+      "market": "US"
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "score": 71,
       "market": "US"
     },
     {
@@ -157,8 +169,8 @@
       "market": "US"
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corp",
+      "ticker": "PCOR",
+      "name": "Procore Technologies",
       "score": 71,
       "market": "US"
     },
@@ -169,8 +181,8 @@
       "market": "UK"
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
+      "ticker": "CDW",
+      "name": "CDW Corp",
       "score": 70,
       "market": "US"
     },
@@ -191,21 +203,15 @@
       "name": "Capgemini",
       "score": 70,
       "market": "FR"
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "score": 69,
-      "market": "US"
     }
   ],
   "topMidCap": [
+    {
+      "ticker": "BRZE",
+      "name": "Braze",
+      "score": 70,
+      "market": "US"
+    },
     {
       "ticker": "AMC",
       "name": "AMC Entertainment",
@@ -217,12 +223,6 @@
       "name": "Land Securities",
       "score": 69,
       "market": "UK"
-    },
-    {
-      "ticker": "BRZE",
-      "name": "Braze",
-      "score": 68,
-      "market": "US"
     },
     {
       "ticker": "RELY",
@@ -293,6 +293,12 @@
       "market": "UK"
     },
     {
+      "ticker": "CON.DE",
+      "name": "Continental",
+      "score": 65,
+      "market": "DE"
+    },
+    {
       "ticker": "RPD",
       "name": "Rapid7",
       "score": 63,
@@ -321,15 +327,9 @@
       "name": "Victrex",
       "score": 63,
       "market": "UK"
-    },
-    {
-      "ticker": "SUPR.L",
-      "name": "Supermarket Income REIT",
-      "score": 63,
-      "market": "UK"
     }
   ],
   "totalStocks": 859,
   "avgScore": 50,
-  "bearishAlertCount": 298
+  "bearishAlertCount": 299
 }
