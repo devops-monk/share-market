@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-26T01:08:08.643Z",
+  "lastUpdated": "2026-12-28T17:43:55.224Z",
   "stockCount": 859,
-  "bearishAlerts": 299,
-  "newsCount": 405,
+  "bearishAlerts": 325,
+  "newsCount": 460,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 7430.93,
-      "sma50": 7405.69,
-      "sma200": 7391.33,
-      "changeFromHigh": -4.96,
+      "price": 7403.99,
+      "sma50": 7398.89,
+      "sma200": 7394.99,
+      "changeFromHigh": -5.31,
       "distributionDays": 5,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
@@ -26,33 +26,33 @@
     },
     "in": {
       "index": "Nifty 50",
-      "price": 25280.4,
-      "sma50": 24746.33,
-      "sma200": 24016.73,
-      "changeFromHigh": -3.98,
+      "price": 25390.65,
+      "sma50": 24799.7,
+      "sma200": 24021.28,
+      "changeFromHigh": -3.56,
       "distributionDays": 2,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "eu": {
       "index": "DAX 40",
-      "price": 26305.62,
-      "sma50": 25697.89,
-      "sma200": 25110.96,
-      "changeFromHigh": -1.74,
+      "price": 26454.58,
+      "sma50": 25719.32,
+      "sma200": 25125.41,
+      "changeFromHigh": -1.19,
       "distributionDays": 5,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
     "asia": {
       "index": "Nikkei 225",
-      "price": 60245.04,
-      "sma50": 60860.08,
-      "sma200": 62670.84,
-      "changeFromHigh": -16.75,
-      "distributionDays": 2,
+      "price": 59947.27,
+      "sma50": 60710.1,
+      "sma200": 62690.67,
+      "changeFromHigh": -17.16,
+      "distributionDays": 4,
       "regime": "correction",
-      "signal": "Down -16.7% from high — correction territory"
+      "signal": "Down -17.2% from high — correction territory"
     },
     "overall": "correction",
     "summary": "Markets showing weakness. Be selective, reduce position sizes, and tighten stops."
