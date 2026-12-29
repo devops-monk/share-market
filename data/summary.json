@@ -1,6 +1,34 @@
 {
   "topOverall": [
     {
+      "ticker": "U",
+      "name": "Unity Software",
+      "score": 74,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corp",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "IMB.L",
       "name": "Imperial Brands",
       "score": 71,
@@ -15,25 +43,11 @@
       "capCategory": "Small"
     },
     {
-      "ticker": "U",
-      "name": "Unity Software",
+      "ticker": "AMC",
+      "name": "AMC Entertainment",
       "score": 70,
       "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "score": 70,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "score": 70,
-      "market": "US",
-      "capCategory": "Large"
+      "capCategory": "Mid"
     },
     {
       "ticker": "CBOE",
@@ -43,8 +57,8 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corp",
+      "ticker": "CLX",
+      "name": "Clorox",
       "score": 70,
       "market": "US",
       "capCategory": "Large"
@@ -55,34 +69,20 @@
       "score": 70,
       "market": "FR",
       "capCategory": "Large"
-    },
-    {
-      "ticker": "7751.T",
-      "name": "Canon",
-      "score": 70,
-      "market": "JP",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
-      "score": 69,
-      "market": "US",
-      "capCategory": "Large"
     }
   ],
   "bottomOverall": [
     {
       "ticker": "BLDR",
       "name": "Builders FirstSource",
-      "score": 17,
+      "score": 21,
       "market": "US",
       "capCategory": "Mid"
     },
     {
       "ticker": "MRVL",
       "name": "Marvell Technology",
-      "score": 20,
+      "score": 21,
       "market": "US",
       "capCategory": "Large"
     },
@@ -94,79 +94,85 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies",
-      "score": 23,
-      "market": "US",
-      "capCategory": "Small"
-    },
-    {
       "ticker": "DOCN",
       "name": "DigitalOcean",
-      "score": 23,
+      "score": 25,
       "market": "US",
       "capCategory": "Mid"
     },
     {
-      "ticker": "FMC",
-      "name": "FMC Corp",
-      "score": 25,
+      "ticker": "CAVA",
+      "name": "Cava Group",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "MARA",
+      "name": "Marathon Digital",
+      "score": 26,
       "market": "US",
       "capCategory": "Small"
     },
     {
-      "ticker": "LEGN",
-      "name": "Legend Biotech",
-      "score": 25,
-      "market": "US",
+      "ticker": "0017.HK",
+      "name": "New World Development",
+      "score": 27,
+      "market": "HK",
       "capCategory": "Mid"
+    },
+    {
+      "ticker": "POLICYBZR.BO",
+      "name": "PB Fintech (PolicyBazaar)",
+      "score": 27,
+      "market": "IN",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
+      "score": 27,
+      "market": "US",
+      "capCategory": "Small"
     },
     {
       "ticker": "APLD",
       "name": "Applied Digital",
-      "score": 25,
+      "score": 27,
       "market": "US",
       "capCategory": "Mid"
-    },
-    {
-      "ticker": "HUBS",
-      "name": "HubSpot",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "LCID",
-      "name": "Lucid Group",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Small"
     }
   ],
   "topLargeCap": [
+    {
+      "ticker": "U",
+      "name": "Unity Software",
+      "score": 74,
+      "market": "US"
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "score": 71,
+      "market": "US"
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron",
+      "score": 71,
+      "market": "US"
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corp",
+      "score": 71,
+      "market": "US"
+    },
     {
       "ticker": "IMB.L",
       "name": "Imperial Brands",
       "score": 71,
       "market": "UK"
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 70,
-      "market": "US"
-    },
-    {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "score": 70,
-      "market": "US"
-    },
-    {
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
-      "score": 70,
-      "market": "US"
     },
     {
       "ticker": "CBOE",
@@ -175,8 +181,8 @@
       "market": "US"
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corp",
+      "ticker": "CLX",
+      "name": "Clorox",
       "score": 70,
       "market": "US"
     },
@@ -187,25 +193,25 @@
       "market": "FR"
     },
     {
-      "ticker": "7751.T",
-      "name": "Canon",
-      "score": 70,
-      "market": "JP"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
+      "ticker": "NDAQ",
+      "name": "Nasdaq Inc",
       "score": 69,
       "market": "US"
     },
     {
-      "ticker": "CME",
-      "name": "CME Group",
+      "ticker": "PCOR",
+      "name": "Procore Technologies",
       "score": 69,
       "market": "US"
     }
   ],
   "topMidCap": [
+    {
+      "ticker": "AMC",
+      "name": "AMC Entertainment",
+      "score": 70,
+      "market": "US"
+    },
     {
       "ticker": "LAND.L",
       "name": "Land Securities",
@@ -219,14 +225,32 @@
       "market": "US"
     },
     {
+      "ticker": "LTC",
+      "name": "LTC Properties",
+      "score": 67,
+      "market": "US"
+    },
+    {
+      "ticker": "MTCH",
+      "name": "Match Group",
+      "score": 67,
+      "market": "US"
+    },
+    {
+      "ticker": "RELY",
+      "name": "Remitly Global",
+      "score": 67,
+      "market": "US"
+    },
+    {
       "ticker": "BME.L",
       "name": "B&M European",
       "score": 67,
       "market": "UK"
     },
     {
-      "ticker": "LTC",
-      "name": "LTC Properties",
+      "ticker": "EPAM",
+      "name": "EPAM Systems",
       "score": 66,
       "market": "US"
     },
@@ -237,33 +261,9 @@
       "market": "UK"
     },
     {
-      "ticker": "EPAM",
-      "name": "EPAM Systems",
+      "ticker": "TMDX",
+      "name": "TransMedics Group",
       "score": 65,
-      "market": "US"
-    },
-    {
-      "ticker": "BLND.L",
-      "name": "British Land",
-      "score": 65,
-      "market": "UK"
-    },
-    {
-      "ticker": "GRG.L",
-      "name": "Greggs",
-      "score": 65,
-      "market": "UK"
-    },
-    {
-      "ticker": "AMC",
-      "name": "AMC Entertainment",
-      "score": 64,
-      "market": "US"
-    },
-    {
-      "ticker": "MTCH",
-      "name": "Match Group",
-      "score": 64,
       "market": "US"
     }
   ],
@@ -291,12 +291,6 @@
       "name": "Card Factory",
       "score": 65,
       "market": "UK"
-    },
-    {
-      "ticker": "PUB.PA",
-      "name": "Publicis",
-      "score": 65,
-      "market": "FR"
     },
     {
       "ticker": "DNLM.L",
@@ -327,9 +321,15 @@
       "name": "Supermarket Income REIT",
       "score": 63,
       "market": "UK"
+    },
+    {
+      "ticker": "RPD",
+      "name": "Rapid7",
+      "score": 62,
+      "market": "US"
     }
   ],
   "totalStocks": 859,
-  "avgScore": 50,
-  "bearishAlertCount": 325
+  "avgScore": 51,
+  "bearishAlertCount": 303
 }
