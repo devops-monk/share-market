@@ -1,11 +1,46 @@
 {
   "topOverall": [
     {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "score": 73,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "1398.HK",
       "name": "ICBC",
       "score": 73,
       "market": "HK",
       "capCategory": "Large"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "score": 72,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "S",
+      "name": "SentinelOne",
+      "score": 72,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corp",
+      "score": 72,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "JDW.L",
+      "name": "J D Wetherspoon",
+      "score": 72,
+      "market": "UK",
+      "capCategory": "Small"
     },
     {
       "ticker": "7203.T",
@@ -15,18 +50,11 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corp",
+      "ticker": "MRNA",
+      "name": "Moderna",
       "score": 71,
       "market": "US",
       "capCategory": "Large"
-    },
-    {
-      "ticker": "JDW.L",
-      "name": "J D Wetherspoon",
-      "score": 71,
-      "market": "UK",
-      "capCategory": "Small"
     },
     {
       "ticker": "MUV2.DE",
@@ -41,50 +69,15 @@
       "score": 71,
       "market": "FR",
       "capCategory": "Large"
-    },
-    {
-      "ticker": "7751.T",
-      "name": "Canon",
-      "score": 71,
-      "market": "JP",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "0939.HK",
-      "name": "China Construction Bank",
-      "score": 71,
-      "market": "HK",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 70,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "GRG.L",
-      "name": "Greggs",
-      "score": 70,
-      "market": "UK",
-      "capCategory": "Mid"
     }
   ],
   "bottomOverall": [
     {
       "ticker": "BLDR",
       "name": "Builders FirstSource",
-      "score": 17,
+      "score": 19,
       "market": "US",
       "capCategory": "Mid"
-    },
-    {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies",
-      "score": 22,
-      "market": "US",
-      "capCategory": "Small"
     },
     {
       "ticker": "ARM",
@@ -94,61 +87,92 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "LEGN",
-      "name": "Legend Biotech",
-      "score": 23,
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
+      "score": 25,
       "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "CAVA",
-      "name": "Cava Group",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Mid"
+      "capCategory": "Small"
     },
     {
       "ticker": "DOCN",
       "name": "DigitalOcean",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "RGTI",
-      "name": "Rigetti Computing",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
-      "ticker": "MPWR",
-      "name": "Monolithic Power Systems",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "FMC",
-      "name": "FMC Corp",
       "score": 25,
       "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "PCVX",
+      "name": "Vaxcyte",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "LEGN",
+      "name": "Legend Biotech",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "0017.HK",
+      "name": "New World Development",
+      "score": 26,
+      "market": "HK",
+      "capCategory": "Mid"
+    },
+    {
+      "ticker": "LUNR",
+      "name": "Intuitive Machines",
+      "score": 26,
+      "market": "US",
       "capCategory": "Small"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Large"
     }
   ],
   "topLargeCap": [
+    {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "score": 73,
+      "market": "US"
+    },
     {
       "ticker": "1398.HK",
       "name": "ICBC",
       "score": 73,
       "market": "HK"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "score": 72,
+      "market": "US"
+    },
+    {
+      "ticker": "S",
+      "name": "SentinelOne",
+      "score": 72,
+      "market": "US"
+    },
+    {
+      "ticker": "CDW",
+      "name": "CDW Corp",
+      "score": 72,
+      "market": "US"
     },
     {
       "ticker": "7203.T",
@@ -157,8 +181,8 @@
       "market": "JP"
     },
     {
-      "ticker": "CDW",
-      "name": "CDW Corp",
+      "ticker": "MRNA",
+      "name": "Moderna",
       "score": 71,
       "market": "US"
     },
@@ -179,38 +203,20 @@
       "name": "Canon",
       "score": 71,
       "market": "JP"
-    },
-    {
-      "ticker": "0939.HK",
-      "name": "China Construction Bank",
-      "score": 71,
-      "market": "HK"
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 70,
-      "market": "US"
-    },
-    {
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
-      "score": 69,
-      "market": "US"
     }
   ],
   "topMidCap": [
     {
-      "ticker": "GRG.L",
-      "name": "Greggs",
+      "ticker": "QLYS",
+      "name": "Qualys",
       "score": 70,
-      "market": "UK"
+      "market": "US"
+    },
+    {
+      "ticker": "BRZE",
+      "name": "Braze",
+      "score": 69,
+      "market": "US"
     },
     {
       "ticker": "BME.L",
@@ -219,59 +225,53 @@
       "market": "UK"
     },
     {
-      "ticker": "BRZE",
-      "name": "Braze",
-      "score": 68,
-      "market": "US"
-    },
-    {
-      "ticker": "AUTO.L",
-      "name": "Auto Trader",
-      "score": 68,
+      "ticker": "GRG.L",
+      "name": "Greggs",
+      "score": 69,
       "market": "UK"
-    },
-    {
-      "ticker": "QLYS",
-      "name": "Qualys",
-      "score": 66,
-      "market": "US"
     },
     {
       "ticker": "AMC",
       "name": "AMC Entertainment",
-      "score": 65,
-      "market": "US"
-    },
-    {
-      "ticker": "EPAM",
-      "name": "EPAM Systems",
-      "score": 65,
-      "market": "US"
-    },
-    {
-      "ticker": "LAND.L",
-      "name": "Land Securities",
-      "score": 65,
-      "market": "UK"
-    },
-    {
-      "ticker": "GTLB",
-      "name": "GitLab",
-      "score": 64,
+      "score": 67,
       "market": "US"
     },
     {
       "ticker": "OCDO.L",
       "name": "Ocado",
-      "score": 64,
+      "score": 67,
       "market": "UK"
+    },
+    {
+      "ticker": "EPAM",
+      "name": "EPAM Systems",
+      "score": 66,
+      "market": "US"
+    },
+    {
+      "ticker": "LTC",
+      "name": "LTC Properties",
+      "score": 65,
+      "market": "US"
+    },
+    {
+      "ticker": "CROX",
+      "name": "Crocs",
+      "score": 65,
+      "market": "US"
+    },
+    {
+      "ticker": "MTCH",
+      "name": "Match Group",
+      "score": 65,
+      "market": "US"
     }
   ],
   "topSmallCap": [
     {
       "ticker": "JDW.L",
       "name": "J D Wetherspoon",
-      "score": 71,
+      "score": 72,
       "market": "UK"
     },
     {
@@ -293,9 +293,33 @@
       "market": "UK"
     },
     {
+      "ticker": "ALFA.L",
+      "name": "Alfa Financial Software",
+      "score": 66,
+      "market": "UK"
+    },
+    {
       "ticker": "CARD.L",
       "name": "Card Factory",
-      "score": 65,
+      "score": 66,
+      "market": "UK"
+    },
+    {
+      "ticker": "CON.DE",
+      "name": "Continental",
+      "score": 66,
+      "market": "DE"
+    },
+    {
+      "ticker": "PUB.PA",
+      "name": "Publicis",
+      "score": 66,
+      "market": "FR"
+    },
+    {
+      "ticker": "FDEV.L",
+      "name": "Frontier Developments",
+      "score": 63,
       "market": "UK"
     },
     {
@@ -303,33 +327,9 @@
       "name": "Bytes Technology",
       "score": 63,
       "market": "UK"
-    },
-    {
-      "ticker": "ALFA.L",
-      "name": "Alfa Financial Software",
-      "score": 63,
-      "market": "UK"
-    },
-    {
-      "ticker": "VCT.L",
-      "name": "Victrex",
-      "score": 63,
-      "market": "UK"
-    },
-    {
-      "ticker": "SUPR.L",
-      "name": "Supermarket Income REIT",
-      "score": 63,
-      "market": "UK"
-    },
-    {
-      "ticker": "KNOS.L",
-      "name": "Kainos Group",
-      "score": 62,
-      "market": "UK"
     }
   ],
   "totalStocks": 859,
-  "avgScore": 50,
-  "bearishAlertCount": 331
+  "avgScore": 51,
+  "bearishAlertCount": 336
 }

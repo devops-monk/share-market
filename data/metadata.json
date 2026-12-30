@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-30T15:05:28.154Z",
+  "lastUpdated": "2026-12-30T21:17:58.073Z",
   "stockCount": 859,
-  "bearishAlerts": 331,
-  "newsCount": 500,
+  "bearishAlerts": 336,
+  "newsCount": 435,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
-      "price": 7389.93,
-      "sma50": 7387.85,
-      "sma200": 7402.32,
-      "changeFromHigh": -5.49,
+      "price": 7331.44,
+      "sma50": 7386.68,
+      "sma200": 7402.03,
+      "changeFromHigh": -6.23,
       "distributionDays": 4,
       "regime": "correction",
       "signal": "Price below SMA200 — trend weakening"
     },
     "uk": {
       "index": "FTSE 100",
-      "price": 10965.14,
-      "sma50": 10745.24,
-      "sma200": 10592.33,
-      "changeFromHigh": -0.12,
+      "price": 10948.63,
+      "sma50": 10744.91,
+      "sma200": 10592.25,
+      "changeFromHigh": -0.27,
       "distributionDays": 3,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
@@ -27,10 +27,10 @@
     "in": {
       "index": "Nifty 50",
       "price": 25078.65,
-      "sma50": 24894.37,
-      "sma200": 24026.97,
+      "sma50": 24852.74,
+      "sma200": 24023.83,
       "changeFromHigh": -4.75,
-      "distributionDays": 1,
+      "distributionDays": 2,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
     },
