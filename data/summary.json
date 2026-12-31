@@ -1,6 +1,13 @@
 {
   "topOverall": [
     {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "score": 74,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "IMB.L",
       "name": "Imperial Brands",
       "score": 74,
@@ -8,16 +15,9 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "score": 72,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
       "ticker": "EPAM",
       "name": "EPAM Systems",
-      "score": 72,
+      "score": 73,
       "market": "US",
       "capCategory": "Mid"
     },
@@ -29,6 +29,34 @@
       "capCategory": "Large"
     },
     {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "score": 71,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
       "ticker": "MUV2.DE",
       "name": "Munich Re",
       "score": 71,
@@ -36,38 +64,10 @@
       "capCategory": "Large"
     },
     {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "score": 70,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 69,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
-      "score": 69,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "CME",
-      "name": "CME Group",
-      "score": 69,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "GEHC",
-      "name": "GE HealthCare",
-      "score": 69,
-      "market": "US",
+      "ticker": "0939.HK",
+      "name": "China Construction Bank",
+      "score": 71,
+      "market": "HK",
       "capCategory": "Large"
     }
   ],
@@ -82,79 +82,79 @@
     {
       "ticker": "CIEN",
       "name": "Ciena Corp",
-      "score": 21,
+      "score": 23,
       "market": "US",
       "capCategory": "Large"
     },
     {
-      "ticker": "CAVA",
-      "name": "Cava Group",
-      "score": 22,
-      "market": "US",
-      "capCategory": "Mid"
-    },
-    {
       "ticker": "RGTI",
       "name": "Rigetti Computing",
-      "score": 22,
+      "score": 23,
       "market": "US",
       "capCategory": "Mid"
     },
     {
       "ticker": "LEGN",
       "name": "Legend Biotech",
-      "score": 23,
+      "score": 25,
       "market": "US",
       "capCategory": "Mid"
     },
     {
+      "ticker": "LUNR",
+      "name": "Intuitive Machines",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "score": 25,
+      "market": "US",
+      "capCategory": "Large"
+    },
+    {
+      "ticker": "OPEN",
+      "name": "Opendoor Technologies",
+      "score": 26,
+      "market": "US",
+      "capCategory": "Small"
+    },
+    {
       "ticker": "DOCN",
       "name": "DigitalOcean",
-      "score": 24,
+      "score": 26,
       "market": "US",
       "capCategory": "Mid"
     },
     {
       "ticker": "CDNS",
       "name": "Cadence Design Systems",
-      "score": 24,
+      "score": 26,
       "market": "US",
       "capCategory": "Large"
     },
     {
-      "ticker": "MRVL",
-      "name": "Marvell Technology",
-      "score": 24,
-      "market": "US",
-      "capCategory": "Large"
-    },
-    {
-      "ticker": "BLDR",
-      "name": "Builders FirstSource",
-      "score": 25,
-      "market": "US",
+      "ticker": "0017.HK",
+      "name": "New World Development",
+      "score": 27,
+      "market": "HK",
       "capCategory": "Mid"
-    },
-    {
-      "ticker": "OPEN",
-      "name": "Opendoor Technologies",
-      "score": 25,
-      "market": "US",
-      "capCategory": "Small"
     }
   ],
   "topLargeCap": [
+    {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets",
+      "score": 74,
+      "market": "US"
+    },
     {
       "ticker": "IMB.L",
       "name": "Imperial Brands",
       "score": 74,
       "market": "UK"
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "score": 72,
-      "market": "US"
     },
     {
       "ticker": "7203.T",
@@ -163,53 +163,53 @@
       "market": "JP"
     },
     {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "score": 71,
+      "market": "US"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "score": 71,
+      "market": "US"
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron",
+      "score": 71,
+      "market": "US"
+    },
+    {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "score": 71,
+      "market": "US"
+    },
+    {
       "ticker": "MUV2.DE",
       "name": "Munich Re",
       "score": 71,
       "market": "DE"
     },
     {
-      "ticker": "ZS",
-      "name": "Zscaler",
-      "score": 70,
-      "market": "US"
+      "ticker": "0939.HK",
+      "name": "China Construction Bank",
+      "score": 71,
+      "market": "HK"
     },
     {
-      "ticker": "U",
-      "name": "Unity Software",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "CME",
-      "name": "CME Group",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "GEHC",
-      "name": "GE HealthCare",
-      "score": 69,
-      "market": "US"
-    },
-    {
-      "ticker": "GEN",
-      "name": "Gen Digital",
-      "score": 69,
-      "market": "US"
+      "ticker": "1398.HK",
+      "name": "ICBC",
+      "score": 71,
+      "market": "HK"
     }
   ],
   "topMidCap": [
     {
       "ticker": "EPAM",
       "name": "EPAM Systems",
-      "score": 72,
+      "score": 73,
       "market": "US"
     },
     {
@@ -237,34 +237,34 @@
       "market": "UK"
     },
     {
+      "ticker": "CROX",
+      "name": "Crocs",
+      "score": 66,
+      "market": "US"
+    },
+    {
+      "ticker": "RELY",
+      "name": "Remitly Global",
+      "score": 66,
+      "market": "US"
+    },
+    {
+      "ticker": "QLYS",
+      "name": "Qualys",
+      "score": 65,
+      "market": "US"
+    },
+    {
       "ticker": "BLND.L",
       "name": "British Land",
       "score": 65,
       "market": "UK"
     },
     {
-      "ticker": "LTC",
-      "name": "LTC Properties",
+      "ticker": "GTLB",
+      "name": "GitLab",
       "score": 64,
       "market": "US"
-    },
-    {
-      "ticker": "QLYS",
-      "name": "Qualys",
-      "score": 64,
-      "market": "US"
-    },
-    {
-      "ticker": "AUTO.L",
-      "name": "Auto Trader",
-      "score": 64,
-      "market": "UK"
-    },
-    {
-      "ticker": "OCDO.L",
-      "name": "Ocado",
-      "score": 64,
-      "market": "UK"
     }
   ],
   "topSmallCap": [
@@ -330,6 +330,6 @@
     }
   ],
   "totalStocks": 859,
-  "avgScore": 50,
-  "bearishAlertCount": 335
+  "avgScore": 51,
+  "bearishAlertCount": 344
 }
