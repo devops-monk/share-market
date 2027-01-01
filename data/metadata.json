@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-31T21:56:08.065Z",
+  "lastUpdated": "2027-01-01T22:11:25.997Z",
   "stockCount": 859,
-  "bearishAlerts": 344,
-  "newsCount": 500,
+  "bearishAlerts": 342,
+  "newsCount": 0,
   "marketRegime": {
     "us": {
       "index": "S&P 500",
@@ -26,10 +26,10 @@
     },
     "in": {
       "index": "Nifty 50",
-      "price": 25309.9,
-      "sma50": 24894.37,
-      "sma200": 24026.97,
-      "changeFromHigh": -3.87,
+      "price": 25275.5,
+      "sma50": 24937.64,
+      "sma200": 24033.38,
+      "changeFromHigh": -4,
       "distributionDays": 2,
       "regime": "bull",
       "signal": "Price > SMA50 > SMA200 — confirmed uptrend"
